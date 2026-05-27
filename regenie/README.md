@@ -10,6 +10,12 @@ age²,
 20 genotyping PCs (`p22009`),
 WES batch (`p32050`),
 20 rare protein-coding variant PCs <br> c) Run `step1` and `step2` <br>
+c) `filter_genotypes_for_wgr.sh` - filter genotype data for whole genome regression analyses for regenie step1 <br>
+d) Run `regenie_step1_lofs.sh` <br>
+e) Run `regenie_step2_lofs_ldl_all.sh` - burden test analyses for all protein-coding genes <br>
+f) Run `regenie_step2_lofs_ldlr_ldl.sh` - burden test analyses for LDLR gene <br>
+
+The below scripts are helper scripts to extract gene information, and find chromosome and ENSG IDs (They are independent of the above pipeline) <br>
 
 To extract gene specific information from the .regenie file <br>
 ```bash
