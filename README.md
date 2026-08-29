@@ -14,3 +14,4 @@ d) `regenie` - run [REGENIE](https://www.nature.com/articles/s41588-021-00870-7)
 
 **References** <br>
 - https://dnanexus.gitbook.io/uk-biobank-rap/science-corner/burden-testing-with-wes
+- https://github.com/gourirajaram/ukbrap_guide - guide on using the various tools on the UKB-RAP platform
